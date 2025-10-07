@@ -1,4 +1,4 @@
-# Todo App Automation with Playwright
+# Todo App Automation with Playwright - hehe
 This project automates the testing of a Todo application using Playwright.
 It follows Page Object Model (POM) with reusable helpers and fixtures for maintainability and readability.
 
